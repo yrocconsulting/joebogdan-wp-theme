@@ -864,6 +864,16 @@
       "file": "posts/fha-vs-va-one-time-close-construction-loans.html"
     },
     {
+      "slug": "builder-confidence-14-year-low-what-builders-should-do",
+      "title": "Builder Confidence Hit a 14-Year Low. What Should North Texas Builders Do Next?",
+      "category": "builders-new-construction",
+      "excerpt": "NAHB's November 2026 index fell to its lowest level since 2012 as price cuts and incentives rose. Here is what North Texas builders can do to keep buyers closing.",
+      "seo_title": "Builder Confidence at a 14-Year Low: What Builders Can Do",
+      "seo_description": "NAHB's November 2026 index fell to its lowest level since 2012 as price cuts and incentives rose. Here is what North Texas builders can do to keep buyers closing.",
+      "image": "feat-joseph-model-home-a.webp",
+      "file": "posts/builder-confidence-14-year-low-what-builders-should-do.html"
+    },
+    {
       "slug": "conforming-loan-limit-north-texas",
       "title": "What Does the 2027 Conforming Loan Limit Mean for North Texas Buyers?",
       "category": "texas-housing-market",
@@ -872,6 +882,36 @@
       "seo_description": "FHFA raised the 2027 conforming loan limit to $855,400 in every Texas county. Here is who it helps in North Texas and what to do if you are near the line.",
       "image": "strategy.webp",
       "file": "posts/conforming-loan-limit-north-texas.html"
+    },
+    {
+      "slug": "lock-or-float-when-mortgage-rates-rise",
+      "title": "Mortgage Rates Rose Again in November. Should You Lock or Float?",
+      "category": "home-buying",
+      "excerpt": "Mortgage rates climbed in mid-November on inflation and Fed worries. Here is how North Texas buyers can decide when to lock a rate and what a lock protects.",
+      "seo_title": "Rates Rose in November: Should Buyers Lock or Float?",
+      "seo_description": "Mortgage rates climbed in mid-November on inflation and Fed worries. Here is how North Texas buyers can decide when to lock a rate and what a lock protects.",
+      "image": "buyers.webp",
+      "file": "posts/lock-or-float-when-mortgage-rates-rise.html"
+    },
+    {
+      "slug": "building-material-costs-custom-home-budget-2026",
+      "title": "Building Material Costs Are Up About 10% in a Year. How Should You Budget a Custom Home?",
+      "category": "construction-land",
+      "excerpt": "Tariffs pushed building material prices about 10% higher over the past year. Here is how North Texas buyers can budget a custom home and protect a construction loan.",
+      "seo_title": "Rising Material Costs: Budgeting a Custom Home in 2026",
+      "seo_description": "Tariffs pushed building material prices about 10% higher over the past year. Here is how North Texas buyers can budget a custom home and protect a construction loan.",
+      "image": "feat-joseph-model-home-c.webp",
+      "file": "posts/building-material-costs-custom-home-budget-2026.html"
+    },
+    {
+      "slug": "small-investors-rental-property-financing-2026",
+      "title": "Big Investors Are Pulling Back. What Does That Mean for Small Rental Investors?",
+      "category": "real-estate-investing",
+      "excerpt": "Investor home purchases slowed in 2026 while small investors gained share. Here is what that means for North Texas rental buyers and how to finance a deal.",
+      "seo_title": "Small Rental Investors in 2026: Financing the Next Deal",
+      "seo_description": "Investor home purchases slowed in 2026 while small investors gained share. Here is what that means for North Texas rental buyers and how to finance a deal.",
+      "image": "strategy.webp",
+      "file": "posts/small-investors-rental-property-financing-2026.html"
     }
   ]
 }

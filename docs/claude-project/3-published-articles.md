@@ -33,6 +33,10 @@ Avoid duplicating these topics; link to them where relevant.
 | Builders & New Construction | Forward Commitment vs. Buydown vs. Price Cut | https://josephbogdan.com/forward-commitment-vs-buydown-vs-price-cut/ |
 | Builders & New Construction | Financing a New Community: What Developers Should Plan | https://josephbogdan.com/financing-a-new-community-what-developers-should-plan/ |
 | Texas Housing & Market | What Does the 2027 Conforming Loan Limit Mean for North Texas Buyers? | https://josephbogdan.com/conforming-loan-limit-north-texas/ |
+| Home Buying | Mortgage Rates Rose Again in November. Should You Lock or Float? | https://josephbogdan.com/lock-or-float-when-mortgage-rates-rise/ |
+| Builders & New Construction | Builder Confidence Hit a 14-Year Low. What Should North Texas Builders Do Next? | https://josephbogdan.com/builder-confidence-14-year-low-what-builders-should-do/ |
+| Real Estate Investing | Big Investors Are Pulling Back. What Does That Mean for Small Rental Investors? | https://josephbogdan.com/small-investors-rental-property-financing-2026/ |
+| Construction & Land Loans | Building Material Costs Are Up About 10% in a Year. How Should You Budget a Custom Home? | https://josephbogdan.com/building-material-costs-custom-home-budget-2026/ |
 
 ## Builder resource pages
 - Builder Financing FAQ: https://josephbogdan.com/builders-developers/builder-financing-faq/
