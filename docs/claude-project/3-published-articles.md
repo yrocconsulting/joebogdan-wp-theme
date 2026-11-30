@@ -32,6 +32,7 @@ Avoid duplicating these topics; link to them where relevant.
 | Builders & New Construction | Forward Commitments Explained for Home Builders | https://josephbogdan.com/forward-commitments-explained-for-builders/ |
 | Builders & New Construction | Forward Commitment vs. Buydown vs. Price Cut | https://josephbogdan.com/forward-commitment-vs-buydown-vs-price-cut/ |
 | Builders & New Construction | Financing a New Community: What Developers Should Plan | https://josephbogdan.com/financing-a-new-community-what-developers-should-plan/ |
+| Texas Housing & Market | What Does the 2027 Conforming Loan Limit Mean for North Texas Buyers? | https://josephbogdan.com/conforming-loan-limit-north-texas/ |
 
 ## Builder resource pages
 - Builder Financing FAQ: https://josephbogdan.com/builders-developers/builder-financing-faq/
