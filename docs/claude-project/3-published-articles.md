@@ -37,6 +37,7 @@ Avoid duplicating these topics; link to them where relevant.
 | Builders & New Construction | Builder Confidence Hit a 14-Year Low. What Should North Texas Builders Do Next? | https://josephbogdan.com/builder-confidence-14-year-low-what-builders-should-do/ |
 | Real Estate Investing | Big Investors Are Pulling Back. What Does That Mean for Small Rental Investors? | https://josephbogdan.com/small-investors-rental-property-financing-2026/ |
 | Construction & Land Loans | Building Material Costs Are Up About 10% in a Year. How Should You Budget a Custom Home? | https://josephbogdan.com/building-material-costs-custom-home-budget-2026/ |
+| Home Buying | Contract Signings Hit a Record Low. What Does a Slower Market Mean for North Texas Buyers? | https://josephbogdan.com/slower-market-what-it-means-for-north-texas-buyers/ |
 
 ## Builder resource pages
 - Builder Financing FAQ: https://josephbogdan.com/builders-developers/builder-financing-faq/
