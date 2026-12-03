@@ -39,6 +39,7 @@ Avoid duplicating these topics; link to them where relevant.
 | Construction & Land Loans | Building Material Costs Are Up About 10% in a Year. How Should You Budget a Custom Home? | https://josephbogdan.com/building-material-costs-custom-home-budget-2026/ |
 | Home Buying | Contract Signings Hit a Record Low. What Does a Slower Market Mean for North Texas Buyers? | https://josephbogdan.com/slower-market-what-it-means-for-north-texas-buyers/ |
 | Builders & New Construction | Most New Homes Sold in October Were Already Built. What Does That Mean for Builders' Spec Plans? | https://josephbogdan.com/completed-homes-led-new-home-sales-builder-spec-strategy/ |
+| Business Owners & Self-Employed | Buying a Home in 2027? How Year-End Write-Offs Can Shrink a Business Owner's Qualifying Income | https://josephbogdan.com/year-end-tax-write-offs-business-owner-mortgage/ |
 
 ## Builder resource pages
 - Builder Financing FAQ: https://josephbogdan.com/builders-developers/builder-financing-faq/
