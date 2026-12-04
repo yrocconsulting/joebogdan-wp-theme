@@ -40,6 +40,7 @@ Avoid duplicating these topics; link to them where relevant.
 | Home Buying | Contract Signings Hit a Record Low. What Does a Slower Market Mean for North Texas Buyers? | https://josephbogdan.com/slower-market-what-it-means-for-north-texas-buyers/ |
 | Builders & New Construction | Most New Homes Sold in October Were Already Built. What Does That Mean for Builders' Spec Plans? | https://josephbogdan.com/completed-homes-led-new-home-sales-builder-spec-strategy/ |
 | Business Owners & Self-Employed | Buying a Home in 2027? How Year-End Write-Offs Can Shrink a Business Owner's Qualifying Income | https://josephbogdan.com/year-end-tax-write-offs-business-owner-mortgage/ |
+| Mortgage Strategy | Refinance Applications Hit Their Slowest Pace Since January 2025. Who Can Still Benefit From Refinancing? | https://josephbogdan.com/refinance-applications-slow-who-still-benefits/ |
 
 ## Builder resource pages
 - Builder Financing FAQ: https://josephbogdan.com/builders-developers/builder-financing-faq/
