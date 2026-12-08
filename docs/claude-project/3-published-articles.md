@@ -42,6 +42,7 @@ Avoid duplicating these topics; link to them where relevant.
 | Business Owners & Self-Employed | Buying a Home in 2027? How Year-End Write-Offs Can Shrink a Business Owner's Qualifying Income | https://josephbogdan.com/year-end-tax-write-offs-business-owner-mortgage/ |
 | Mortgage Strategy | Refinance Applications Hit Their Slowest Pace Since January 2025. Who Can Still Benefit From Refinancing? | https://josephbogdan.com/refinance-applications-slow-who-still-benefits/ |
 | Texas Housing & Market | What Are the 2027 FHA Loan Limits in Dallas-Fort Worth? | https://josephbogdan.com/fha-loan-limits-2027-dallas-fort-worth/ |
+| Home Buying | The Fed Meets This Week. Does a Fed Rate Hike Mean Higher Mortgage Rates for Buyers? | https://josephbogdan.com/does-a-fed-rate-hike-raise-mortgage-rates/ |
 
 ## Builder resource pages
 - Builder Financing FAQ: https://josephbogdan.com/builders-developers/builder-financing-faq/
