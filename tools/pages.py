@@ -57,6 +57,7 @@ home = page(
             ),
             cls="split-form",
         ),
+        group(sc('[jb_field_notes bare="yes"]'), cls="builders-field"),
         tone="navy",
         id="builders",
     ),
@@ -77,7 +78,7 @@ home = page(
     ),
     section(
         split(
-            [sc('[jb_photo file="joe-headshot.webp" alt="Joseph Bogdan, Senior Loan Officer" class="photo-portrait"]'),
+            [sc('[jb_photo file="photo-joseph-wwii-memorial.webp" alt="Joseph Bogdan on the National Mall in Washington, D.C." class="photo-tall photo-arch"]'),
              sc('[jb_video title="Meet Joseph in 90 seconds"]')],
             [p("Meet Joseph Bogdan", "eyebrow"),
              h("A Loan Officer Who Has Sat on Your Side of the Desk.", 2, "section-title"),
@@ -446,6 +447,7 @@ builders = page(
              buttons(button("Talk With Joseph About Your Communities", "#partner"))],
             cls="split-media-left",
         ),
+        group(sc('[jb_field_notes bare="yes" eyebrow="From the Showcase" title="Walking New Designs With the People Who Build Them." skip="photo-joseph-national-mall.webp" lede="A few moments from the Innovative Housing Showcase: inside new home designs, reviewing plans and meeting the manufacturers behind them."]'), cls="builders-field"),
         tone="white",
     ),
     section(

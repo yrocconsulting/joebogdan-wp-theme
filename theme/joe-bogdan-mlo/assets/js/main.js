@@ -582,6 +582,53 @@
 		}
 	});
 
+	/* ---------- Field notes: drag, buttons, progress ---------- */
+	each('.field-notes', function (box) {
+		var track = box.querySelector('.field-track');
+		var bar = box.querySelector('[data-field-bar]');
+		var scope = box.closest('section') || box.parentElement;
+		var prev = scope.querySelector('[data-field-prev]');
+		var next = scope.querySelector('[data-field-next]');
+		function update() {
+			var max = track.scrollWidth - track.clientWidth;
+			var k = max > 0 ? track.scrollLeft / max : 1;
+			var vis = track.scrollWidth ? track.clientWidth / track.scrollWidth : 1;
+			if (bar) { bar.style.width = (vis * 100).toFixed(1) + '%'; bar.style.transform = 'translateX(' + (k * (1 / vis - 1) * 100).toFixed(1) + '%)'; }
+			if (prev) prev.disabled = track.scrollLeft < 4;
+			if (next) next.disabled = track.scrollLeft > max - 4;
+		}
+		function page(dir) {
+			track.scrollBy({ left: dir * track.clientWidth * 0.8, behavior: reduce ? 'auto' : 'smooth' });
+		}
+		if (prev) prev.addEventListener('click', function () { page(-1); });
+		if (next) next.addEventListener('click', function () { page(1); });
+		track.addEventListener('scroll', update, { passive: true });
+		window.addEventListener('resize', update);
+		Array.prototype.forEach.call(track.querySelectorAll('img'), function (img) { img.addEventListener('load', update); });
+		update();
+		// Mouse drag (touch already scrolls natively).
+		var down = false, startX = 0, startLeft = 0, moved = false;
+		track.addEventListener('pointerdown', function (e) {
+			if (e.pointerType !== 'mouse') return;
+			down = true; moved = false; startX = e.clientX; startLeft = track.scrollLeft;
+		});
+		window.addEventListener('pointermove', function (e) {
+			if (!down) return;
+			var dx = e.clientX - startX;
+			if (Math.abs(dx) > 4) { moved = true; track.classList.add('is-dragging'); }
+			track.scrollLeft = startLeft - dx;
+		});
+		window.addEventListener('pointerup', function () {
+			if (!down) return;
+			down = false; track.classList.remove('is-dragging');
+		});
+		track.addEventListener('click', function (e) { if (moved) { e.preventDefault(); moved = false; } }, true);
+		track.addEventListener('keydown', function (e) {
+			if (e.key === 'ArrowRight') { e.preventDefault(); page(1); }
+			if (e.key === 'ArrowLeft') { e.preventDefault(); page(-1); }
+		});
+	});
+
 	/* ---------- Process progress line ---------- */
 	each('.process-steps[data-progress]', function (ol) {
 		var items = ol.querySelectorAll('li');

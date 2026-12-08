@@ -79,7 +79,8 @@ URL from the site facts).
 
 Images: use one that suits the audience and was not used by the previous
 three daily posts. Builder or construction topics: `feat-joseph-model-home-a/b/c.webp`,
-`feat-joseph-national-mall.webp`. Buyers: `buyers.webp`. Business owners:
+`feat-joseph-national-mall.webp`, `feat-joseph-builder-kitchen.webp`,
+`feat-joseph-plan-review.webp`, `feat-joseph-showcase-booth.webp`. Buyers: `buyers.webp`. Business owners:
 `business-owners.webp`. Luxury: `luxury.webp`. Market and strategy: `strategy.webp`.
 
 Quality bar (Google and AI assistants reward this; thin daily content hurts the site):

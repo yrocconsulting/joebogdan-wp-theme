@@ -280,3 +280,69 @@ add_shortcode( 'jb_marquee', function ( $atts ) {
 	};
 	return '<section class="marquee" aria-label="Loan programs offered in Texas"><div class="marquee-track">' . $list( false ) . $list( true ) . '</div></section>';
 } );
+
+/**
+ * [jb_field_notes tone="navy|ivory"] - swipeable strip of real photos from
+ * the Innovative Housing Showcase on the National Mall.
+ */
+add_shortcode( 'jb_field_notes', function ( $atts ) {
+	$a = shortcode_atts( array(
+		'eyebrow' => 'Field Notes',
+		'title'   => 'Out Where New Homes Are Being Designed.',
+		'lede'    => 'Joseph spent time at the Innovative Housing Showcase on the National Mall in Washington, D.C., walking new home designs and talking with the people who build, supply and finance them.',
+		'tone'    => 'ivory',
+		'bare'    => '',
+		'skip'    => '',
+	), $atts );
+	$photos = array(
+		array( 'field-showcase-entrance.webp', 'At the Innovative Housing Showcase', 'Joseph Bogdan talking with an exhibitor at the Innovative Housing Showcase in Washington, D.C.' ),
+		array( 'field-showcase-kitchen.webp', 'Inside a showcase home, comparing notes on new construction', 'Joseph Bogdan in conversation inside a showcase home kitchen' ),
+		array( 'field-plan-review.webp', 'Reviewing plans and specs with a builder', 'Joseph Bogdan reviewing plans with a builder inside a showcase home' ),
+		array( 'field-building-products.webp', 'Meeting building-product manufacturers', 'Joseph Bogdan with building-product representatives at the showcase' ),
+		array( 'field-exhibitor-booth.webp', 'Visiting exhibitors working on new ways to build', 'Joseph Bogdan visiting an exhibitor booth at the showcase' ),
+		array( 'photo-joseph-national-mall.webp', 'On the National Mall, with the U.S. Capitol behind him', 'Joseph Bogdan on the National Mall with the U.S. Capitol in the background' ),
+	);
+	if ( $a['skip'] ) {
+		$skip   = array_map( 'trim', explode( ',', $a['skip'] ) );
+		$photos = array_values( array_filter( $photos, function ( $ph ) use ( $skip ) {
+			return ! in_array( $ph[0], $skip, true );
+		} ) );
+	}
+	ob_start();
+	if ( ! $a['bare'] ) :
+		?>
+	<section class="section section-<?php echo esc_attr( $a['tone'] ); ?> field-notes-section">
+		<div class="wrap">
+		<?php endif; ?>
+			<div class="field-notes-head">
+				<div data-reveal>
+					<p class="eyebrow"><?php echo esc_html( $a['eyebrow'] ); ?></p>
+					<h2 class="section-title"><?php echo esc_html( $a['title'] ); ?></h2>
+					<p class="section-lede"><?php echo esc_html( $a['lede'] ); ?></p>
+				</div>
+				<div class="field-notes-nav" aria-hidden="true">
+					<button type="button" class="field-btn" data-field-prev tabindex="-1"><?php echo jb_icon( 'arrow' ); ?></button>
+					<button type="button" class="field-btn" data-field-next tabindex="-1"><?php echo jb_icon( 'arrow' ); ?></button>
+				</div>
+			</div>
+			<div class="field-notes" data-field-notes>
+				<ul class="field-track" tabindex="0" aria-label="Photos from the Innovative Housing Showcase">
+					<?php foreach ( $photos as $i => $ph ) : ?>
+						<?php $size = @getimagesize( JB_DIR . '/assets/images/' . $ph[0] ); // phpcs:ignore ?>
+						<li class="field-item">
+							<figure>
+								<img src="<?php echo jb_img( $ph[0] ); ?>" alt="<?php echo esc_attr( $ph[2] ); ?>" width="<?php echo (int) ( $size ? $size[0] : 1200 ); ?>" height="<?php echo (int) ( $size ? $size[1] : 900 ); ?>" loading="lazy" decoding="async" draggable="false">
+								<figcaption><span><?php echo esc_html( sprintf( '%02d', $i + 1 ) ); ?></span><?php echo esc_html( $ph[1] ); ?></figcaption>
+							</figure>
+						</li>
+					<?php endforeach; ?>
+				</ul>
+				<div class="field-progress" aria-hidden="true"><span data-field-bar></span></div>
+			</div>
+		<?php if ( ! $a['bare'] ) : ?>
+		</div>
+	</section>
+		<?php
+	endif;
+	return ob_get_clean();
+} );
