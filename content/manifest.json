@@ -912,6 +912,66 @@
       "seo_description": "Investor home purchases slowed in 2026 while small investors gained share. Here is what that means for North Texas rental buyers and how to finance a deal.",
       "image": "strategy.webp",
       "file": "posts/small-investors-rental-property-financing-2026.html"
+    },
+    {
+      "slug": "slower-market-what-it-means-for-north-texas-buyers",
+      "title": "Contract Signings Hit a Record Low. What Does a Slower Market Mean for North Texas Buyers?",
+      "category": "home-buying",
+      "excerpt": "NAR says pending home sales hit a record low in October 2026. Here is what a slower market can mean for North Texas buyers' negotiating room and financing.",
+      "seo_title": "Record-Low Pending Sales: What It Means for Texas Buyers",
+      "seo_description": "NAR says pending home sales hit a record low in October 2026. Here is what a slower market can mean for North Texas buyers' negotiating room and financing.",
+      "image": "feat-joseph-model-home-b.webp",
+      "file": "posts/slower-market-what-it-means-for-north-texas-buyers.html"
+    },
+    {
+      "slug": "completed-homes-led-new-home-sales-builder-spec-strategy",
+      "title": "Most New Homes Sold in October Were Already Built. What Does That Mean for Builders' Spec Plans?",
+      "category": "builders-new-construction",
+      "excerpt": "Census data shows completed homes made up more than half of October 2026 new-home sales. Here is how financing shapes spec versus to-be-built plans in North Texas.",
+      "seo_title": "Completed Homes Led New-Home Sales: Spec Plans for Builders",
+      "seo_description": "Census data shows completed homes made up more than half of October 2026 new-home sales. Here is how financing shapes spec versus to-be-built plans in North Texas.",
+      "image": "feat-joseph-national-mall.webp",
+      "file": "posts/completed-homes-led-new-home-sales-builder-spec-strategy.html"
+    },
+    {
+      "slug": "year-end-tax-write-offs-business-owner-mortgage",
+      "title": "Buying a Home in 2027? How Year-End Write-Offs Can Shrink a Business Owner's Qualifying Income",
+      "category": "business-owners",
+      "excerpt": "A November 2026 survey found most loan originators see tax write-offs cutting business owners' qualifying income. Here is what to review before year-end.",
+      "seo_title": "Year-End Write-Offs and Your 2027 Mortgage Qualifying Income",
+      "seo_description": "A November 2026 survey found most loan originators see tax write-offs cutting business owners' qualifying income. Here is what to review before year-end.",
+      "image": "business-owners.webp",
+      "file": "posts/year-end-tax-write-offs-business-owner-mortgage.html"
+    },
+    {
+      "slug": "refinance-applications-slow-who-still-benefits",
+      "title": "Refinance Applications Hit Their Slowest Pace Since January 2025. Who Can Still Benefit From Refinancing?",
+      "category": "mortgage-strategy",
+      "excerpt": "MBA data shows refinance demand at its slowest since January 2025. Here is when a refinance can still make sense for North Texas homeowners, and Texas rules to know.",
+      "seo_title": "Slow Refinance Market: Who Can Still Benefit in Texas?",
+      "seo_description": "MBA data shows refinance demand at its slowest since January 2025. Here is when a refinance can still make sense for North Texas homeowners, and Texas rules to know.",
+      "image": "strategy.webp",
+      "file": "posts/refinance-applications-slow-who-still-benefits.html"
+    },
+    {
+      "slug": "fha-loan-limits-2027-dallas-fort-worth",
+      "title": "What Are the 2027 FHA Loan Limits in Dallas-Fort Worth?",
+      "category": "texas-housing-market",
+      "excerpt": "HUD set 2027 FHA loan limits on Dec. 4, 2026. The DFW one-unit limit stays at $563,500 while the national floor rises. Here is what North Texas buyers should know.",
+      "seo_title": "2027 FHA Loan Limits in Dallas-Fort Worth Explained",
+      "seo_description": "HUD set 2027 FHA loan limits on Dec. 4, 2026. The DFW one-unit limit stays at $563,500 while the national floor rises. Here is what North Texas buyers should know.",
+      "image": "buyers.webp",
+      "file": "posts/fha-loan-limits-2027-dallas-fort-worth.html"
+    },
+    {
+      "slug": "does-a-fed-rate-hike-raise-mortgage-rates",
+      "title": "The Fed Meets This Week. Does a Fed Rate Hike Mean Higher Mortgage Rates for Buyers?",
+      "category": "home-buying",
+      "excerpt": "The Federal Reserve meets Dec. 8-9, 2026, and markets expect a hike. Here is how Fed moves and mortgage rates connect, and what North Texas buyers can do now.",
+      "seo_title": "Does a Fed Rate Hike Raise Mortgage Rates for Buyers?",
+      "seo_description": "The Federal Reserve meets Dec. 8-9, 2026, and markets expect a hike. Here is how Fed moves and mortgage rates connect, and what North Texas buyers can do now.",
+      "image": "feat-joseph-model-home-a.webp",
+      "file": "posts/does-a-fed-rate-hike-raise-mortgage-rates.html"
     }
   ]
 }

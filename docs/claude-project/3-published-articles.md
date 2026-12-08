@@ -37,6 +37,12 @@ Avoid duplicating these topics; link to them where relevant.
 | Builders & New Construction | Builder Confidence Hit a 14-Year Low. What Should North Texas Builders Do Next? | https://josephbogdan.com/builder-confidence-14-year-low-what-builders-should-do/ |
 | Real Estate Investing | Big Investors Are Pulling Back. What Does That Mean for Small Rental Investors? | https://josephbogdan.com/small-investors-rental-property-financing-2026/ |
 | Construction & Land Loans | Building Material Costs Are Up About 10% in a Year. How Should You Budget a Custom Home? | https://josephbogdan.com/building-material-costs-custom-home-budget-2026/ |
+| Home Buying | Contract Signings Hit a Record Low. What Does a Slower Market Mean for North Texas Buyers? | https://josephbogdan.com/slower-market-what-it-means-for-north-texas-buyers/ |
+| Builders & New Construction | Most New Homes Sold in October Were Already Built. What Does That Mean for Builders' Spec Plans? | https://josephbogdan.com/completed-homes-led-new-home-sales-builder-spec-strategy/ |
+| Business Owners & Self-Employed | Buying a Home in 2027? How Year-End Write-Offs Can Shrink a Business Owner's Qualifying Income | https://josephbogdan.com/year-end-tax-write-offs-business-owner-mortgage/ |
+| Mortgage Strategy | Refinance Applications Hit Their Slowest Pace Since January 2025. Who Can Still Benefit From Refinancing? | https://josephbogdan.com/refinance-applications-slow-who-still-benefits/ |
+| Texas Housing & Market | What Are the 2027 FHA Loan Limits in Dallas-Fort Worth? | https://josephbogdan.com/fha-loan-limits-2027-dallas-fort-worth/ |
+| Home Buying | The Fed Meets This Week. Does a Fed Rate Hike Mean Higher Mortgage Rates for Buyers? | https://josephbogdan.com/does-a-fed-rate-hike-raise-mortgage-rates/ |
 
 ## Builder resource pages
 - Builder Financing FAQ: https://josephbogdan.com/builders-developers/builder-financing-faq/
