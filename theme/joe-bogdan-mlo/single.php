@@ -4,6 +4,7 @@ get_header();
 while ( have_posts() ) :
 	the_post();
 	$cats = get_the_category();
+	list( $jb_content, $jb_toc ) = jb_toc_content( apply_filters( 'the_content', get_the_content() ) );
 	?>
 	<article class="article">
 		<header class="page-hero article-hero">
@@ -19,16 +20,28 @@ while ( have_posts() ) :
 				<p class="article-meta">
 					By <a href="<?php echo esc_url( home_url( '/about-joseph/' ) ); ?>"><?php echo esc_html( jb_opt( 'name' ) ); ?></a>, <?php echo esc_html( jb_opt( 'title' ) ); ?>, NMLS #<?php echo esc_html( jb_opt( 'nmls' ) ); ?>
 					· Updated <time datetime="<?php echo esc_attr( get_the_modified_date( 'c' ) ); ?>"><?php echo esc_html( get_the_modified_date() ); ?></time>
+					· <?php echo (int) jb_reading_minutes( $jb_content ); ?> min read
 				</p>
 			</div>
 		</header>
 
-		<div class="section section-ivory">
-			<div class="wrap wrap-narrow prose">
+		<div class="section section-ivory article-section">
+			<div class="wrap article-layout<?php echo count( $jb_toc ) > 2 ? ' has-toc' : ''; ?>">
+			<?php if ( count( $jb_toc ) > 2 ) : ?>
+				<details class="toc" open>
+					<summary class="toc-title">In this article</summary>
+					<nav aria-label="In this article"><ol>
+						<?php foreach ( $jb_toc as $jb_item ) : ?>
+							<li><a href="#<?php echo esc_attr( $jb_item[0] ); ?>"><?php echo esc_html( $jb_item[1] ); ?></a></li>
+						<?php endforeach; ?>
+					</ol></nav>
+				</details>
+			<?php endif; ?>
+			<div class="prose article-prose">
 				<?php if ( has_post_thumbnail() ) : ?>
 					<figure class="article-image"><?php the_post_thumbnail( 'jb-wide' ); ?></figure>
 				<?php endif; ?>
-				<?php the_content(); ?>
+				<?php echo $jb_content; // phpcs:ignore WordPress.Security.EscapeOutput -- filtered post content. ?>
 
 				<aside class="author-box" aria-label="About the author">
 					<img src="<?php echo jb_img( 'joe-headshot-sm.webp' ); ?>" alt="<?php echo esc_attr( jb_opt( 'name' ) ); ?>" width="96" height="120" loading="lazy">
@@ -43,7 +56,9 @@ while ( have_posts() ) :
 				</aside>
 				<p class="fine-print">This article is for general education and is not a commitment to lend or an offer of credit. Program availability, rates and terms depend on your full financial picture and are subject to change.</p>
 			</div>
+			</div>
 		</div>
+		<div class="read-progress" aria-hidden="true"><span></span></div>
 	</article>
 	<?php
 	jb_cta_band( jb_post_cta() );

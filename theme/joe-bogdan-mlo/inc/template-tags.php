@@ -263,3 +263,48 @@ function jb_post_card( $heading = 'h3' ) {
 	</article>
 	<?php
 }
+
+/**
+ * Give every H2 in a post an id and return a table of contents for it.
+ *
+ * @param string $content Filtered post content.
+ * @return array { 0: content with ids, 1: list of [id, text] }
+ */
+function jb_toc_content( $content ) {
+	$toc  = array();
+	$used = array();
+	$content = preg_replace_callback(
+		'#<h2([^>]*)>(.*?)</h2>#is',
+		function ( $m ) use ( &$toc, &$used ) {
+			$text = trim( wp_strip_all_tags( $m[2] ) );
+			if ( '' === $text ) {
+				return $m[0];
+			}
+			if ( preg_match( '/\sid=["\']([^"\']+)["\']/', $m[1], $idm ) ) {
+				$id = $idm[1];
+				$attrs = $m[1];
+			} else {
+				$base = sanitize_title( $text );
+				$base = $base ? substr( $base, 0, 60 ) : 'section';
+				$id   = $base;
+				$n    = 2;
+				while ( isset( $used[ $id ] ) ) {
+					$id = $base . '-' . $n++;
+				}
+				$attrs = ' id="' . esc_attr( $id ) . '"' . $m[1];
+			}
+			$used[ $id ] = true;
+			if ( 'sources' !== strtolower( $text ) ) {
+				$toc[] = array( $id, $text );
+			}
+			return '<h2' . $attrs . '>' . $m[2] . '</h2>';
+		},
+		$content
+	);
+	return array( $content, $toc );
+}
+
+/** Estimated reading time in minutes. */
+function jb_reading_minutes( $content ) {
+	return max( 1, (int) round( str_word_count( wp_strip_all_tags( $content ) ) / 230 ) );
+}

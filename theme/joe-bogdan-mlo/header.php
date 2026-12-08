@@ -5,6 +5,7 @@
 <meta charset="<?php bloginfo( 'charset' ); ?>">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#132238">
+<script>document.documentElement.classList.add('js');</script>
 <?php wp_head(); ?>
 </head>
 <body <?php body_class(); ?>>

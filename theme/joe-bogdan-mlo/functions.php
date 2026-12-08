@@ -13,6 +13,7 @@ require JB_DIR . '/inc/settings.php';
 require JB_DIR . '/inc/setup.php';
 require JB_DIR . '/inc/template-tags.php';
 require JB_DIR . '/inc/shortcodes.php';
+require JB_DIR . '/inc/interactive.php';
 require JB_DIR . '/inc/leads.php';
 require JB_DIR . '/inc/seo.php';
 require JB_DIR . '/inc/indexnow.php';

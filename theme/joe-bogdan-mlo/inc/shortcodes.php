@@ -28,6 +28,8 @@ add_shortcode( 'jb_hero', function ( $atts ) {
 		'form_heading' => '',
 		'note'         => '',
 		'builder'      => '',
+		'rotate'       => '',
+		'routes'       => '',
 	), $atts );
 
 	$url = 0 === strpos( $a['cta_url'], 'http' ) || 0 === strpos( $a['cta_url'], '#' ) ? $a['cta_url'] : home_url( $a['cta_url'] );
@@ -42,7 +44,7 @@ add_shortcode( 'jb_hero', function ( $atts ) {
 				<?php if ( $a['eyebrow'] ) : ?>
 					<p class="hero-badge"><?php echo esc_html( $a['eyebrow'] ); ?></p>
 				<?php endif; ?>
-				<h1 class="hero-title"><?php echo esc_html( $a['title'] ); ?><?php if ( $a['accent'] ) : ?> <em><?php echo esc_html( $a['accent'] ); ?></em><?php endif; ?></h1>
+				<h1 class="hero-title"><?php echo esc_html( $a['title'] ); ?><?php if ( $a['accent'] && $a['rotate'] ) : ?> <em class="hero-accent"><span class="screen-reader-text"><?php echo esc_html( $a['accent'] ); ?></span><span class="rotator" aria-hidden="true" data-words="<?php echo esc_attr( $a['rotate'] ); ?>"><span class="rotator-word"><?php echo esc_html( $a['accent'] ); ?></span></span></em><?php elseif ( $a['accent'] ) : ?> <em><?php echo esc_html( $a['accent'] ); ?></em><?php endif; ?></h1>
 				<?php if ( $a['lede'] ) : ?>
 					<p class="hero-lede"><?php echo esc_html( $a['lede'] ); ?></p>
 				<?php endif; ?>
@@ -60,6 +62,24 @@ add_shortcode( 'jb_hero', function ( $atts ) {
 				</div>
 				<?php if ( $a['note'] ) : ?>
 					<p class="hero-note"><?php echo esc_html( $a['note'] ); ?></p>
+				<?php endif; ?>
+				<?php if ( $a['routes'] ) : ?>
+					<nav class="hero-routes" aria-label="Jump to your situation">
+						<span class="hero-routes-label">I want to</span>
+						<?php
+						$jb_routes = array(
+							array( 'Buy a home', '/loan-programs/home-purchase/' ),
+							array( 'Build a home', '/loan-programs/construction-loans/' ),
+							array( 'Refinance', '/loan-programs/refinance/' ),
+							array( 'Invest', '/loan-programs/investment-property/' ),
+							array( 'Find my path', '#pathfinder' ),
+						);
+						foreach ( $jb_routes as $jb_r ) :
+							$jb_href = '#' === $jb_r[1][0] ? $jb_r[1] : home_url( $jb_r[1] );
+							?>
+							<a href="<?php echo esc_url( $jb_href ); ?>"><?php echo esc_html( $jb_r[0] ); ?></a>
+						<?php endforeach; ?>
+					</nav>
 				<?php endif; ?>
 				<?php if ( $a['builder'] ) : ?>
 					<a class="hero-builder" href="<?php echo esc_url( home_url( '/builders-developers/' ) ); ?>"><?php echo jb_icon( 'building' ); ?><span><strong>Builder or developer?</strong> Become a preferred lending partner</span><?php echo jb_icon( 'arrow' ); ?></a>
@@ -80,6 +100,10 @@ add_shortcode( 'jb_hero', function ( $atts ) {
 						<strong><?php echo esc_html( jb_opt( 'name' ) ); ?></strong>
 						<span><?php echo esc_html( jb_opt( 'title' ) ); ?> · NMLS #<?php echo esc_html( jb_opt( 'nmls' ) ); ?></span>
 					</div>
+					<?php if ( 'home' === $a['variant'] && ! $jb_is_photo ) : ?>
+						<span class="hero-chip hero-chip-a" aria-hidden="true"><?php echo jb_icon( 'pin' ); ?> <?php echo esc_html( jb_opt( 'city' ) ); ?> office</span>
+						<span class="hero-chip hero-chip-b" aria-hidden="true"><?php echo jb_icon( 'shield' ); ?> No credit pull to start</span>
+					<?php endif; ?>
 				</div>
 			<?php endif; ?>
 		</div>
@@ -180,7 +204,7 @@ add_shortcode( 'jb_process', function ( $atts ) {
 				<p class="eyebrow">How It Works</p>
 				<h2 class="section-title"><?php echo esc_html( $a['title'] ); ?></h2>
 			</div>
-			<ol class="process-steps">
+			<ol class="process-steps" data-progress>
 				<?php foreach ( $steps as $i => $step ) : ?>
 					<li>
 						<span class="process-num"><?php echo esc_html( sprintf( '%02d', $i + 1 ) ); ?></span>

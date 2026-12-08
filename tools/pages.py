@@ -34,9 +34,11 @@ home = page(
        'title="Mortgage Strategy for Your Next" accent="Move." '
        'lede="Buying your first home, stepping up to a luxury property or qualifying with business income? Joseph Bogdan structures the loan around your life - and picks up the phone when it matters." '
        'cta="Discover Your Buying Power" cta_url="/get-pre-approved/" image="joe-headshot.webp" '
-       'note="Free personalized analysis · No credit pull · Based in Flower Mound, serving North Texas" builder="yes"]'),
+       'note="Free personalized analysis · No credit pull · Based in Flower Mound, serving North Texas" builder="yes" '
+       'rotate="Move.|First Home.|Custom Build.|Investment.|Chapter." routes="yes"]'),
     sc("[jb_trust]"),
     sc("[jb_intent]"),
+    sc("[jb_marquee]"),
     section(
         group(
             group(
@@ -58,6 +60,7 @@ home = page(
         tone="navy",
         id="builders",
     ),
+    sc("[jb_pathfinder]"),
     form_section(
         "Discover Your Buying Power",
         "Know Your Number Before You Fall in Love With a House.",
@@ -120,6 +123,7 @@ home = page(
         tone="ivory",
     ),
     sc('[jb_process title="Conversation → Strategy → Approval → Closing" cta="Start With a Conversation" url="/contact/"]'),
+    sc("[jb_service_area]"),
     faq("Straight Answers, Before You Ask.", [
         ("How much house can I afford?",
          "It depends on your income, monthly debts, savings, credit and the loan program - plus Texas property taxes and insurance, which matter more here than in many states. Joseph’s free buying-power analysis turns those numbers into a realistic price range and payment."),

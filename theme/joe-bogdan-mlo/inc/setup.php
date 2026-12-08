@@ -36,6 +36,7 @@ function jb_asset_version( $path ) {
 add_action( 'wp_enqueue_scripts', function () {
 	wp_enqueue_style( 'jb-fonts', JB_URI . '/assets/css/fonts.css', array(), jb_asset_version( 'assets/css/fonts.css' ) );
 	wp_enqueue_style( 'jb-main', JB_URI . '/assets/css/main.css', array( 'jb-fonts' ), jb_asset_version( 'assets/css/main.css' ) );
+	wp_enqueue_style( 'jb-experience', JB_URI . '/assets/css/experience.css', array( 'jb-main' ), jb_asset_version( 'assets/css/experience.css' ) );
 	wp_enqueue_script( 'jb-main', JB_URI . '/assets/js/main.js', array(), jb_asset_version( 'assets/js/main.js' ), array( 'strategy' => 'defer', 'in_footer' => true ) );
 	wp_localize_script( 'jb-main', 'JB', array(
 		'leadEndpoint' => esc_url_raw( rest_url( 'jb/v1/lead' ) ),
