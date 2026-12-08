@@ -173,7 +173,7 @@
 .pathfinder {
 	position: relative; padding: clamp(24px, 3.4vw, 40px); border-radius: 28px;
 	background: linear-gradient(165deg, var(--navy) 0%, var(--navy-deep) 100%); color: var(--ivory);
-	box-shadow: 0 50px 90px -40px rgba(10, 20, 32, .7); overflow: hidden; min-height: 440px;
+	box-shadow: 0 50px 90px -40px rgba(10, 20, 32, .7); overflow: hidden; overflow: clip; min-height: 440px;
 }
 .pathfinder::before {
 	content: ""; position: absolute; bottom: -220px; right: -70px; width: 280px; height: 380px; border-radius: var(--arch);

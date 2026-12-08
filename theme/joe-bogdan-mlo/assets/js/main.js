@@ -522,6 +522,7 @@
 			back.hidden = true;
 			result.hidden = false;
 			result.focus({ preventScroll: true });
+			box.scrollTop = 0; box.scrollLeft = 0;
 			if (window.dataLayer) window.dataLayer.push({ event: 'pathfinder_complete', goal: answers.goal, income: answers.income, extra: answers.extra });
 		}
 
@@ -540,6 +541,7 @@
 			form.hidden = false;
 			head.hidden = false;
 			result.hidden = true;
+			box.scrollTop = 0; box.scrollLeft = 0;
 			show(0);
 			var first = qs[0].querySelector('input');
 			if (first) first.focus({ preventScroll: true });
