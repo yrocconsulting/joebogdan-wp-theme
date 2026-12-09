@@ -43,6 +43,7 @@ Avoid duplicating these topics; link to them where relevant.
 | Mortgage Strategy | Refinance Applications Hit Their Slowest Pace Since January 2025. Who Can Still Benefit From Refinancing? | https://josephbogdan.com/refinance-applications-slow-who-still-benefits/ |
 | Texas Housing & Market | What Are the 2027 FHA Loan Limits in Dallas-Fort Worth? | https://josephbogdan.com/fha-loan-limits-2027-dallas-fort-worth/ |
 | Home Buying | The Fed Meets This Week. Does a Fed Rate Hike Mean Higher Mortgage Rates for Buyers? | https://josephbogdan.com/does-a-fed-rate-hike-raise-mortgage-rates/ |
+| Builders & New Construction | How Do the 2027 FHA and Conforming Loan Limits Affect North Texas Builders' Price Points? | https://josephbogdan.com/loan-limits-north-texas-builder-price-points/ |
 
 ## Builder resource pages
 - Builder Financing FAQ: https://josephbogdan.com/builders-developers/builder-financing-faq/
