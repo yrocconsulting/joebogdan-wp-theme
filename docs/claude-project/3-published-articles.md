@@ -44,6 +44,7 @@ Avoid duplicating these topics; link to them where relevant.
 | Texas Housing & Market | What Are the 2027 FHA Loan Limits in Dallas-Fort Worth? | https://josephbogdan.com/fha-loan-limits-2027-dallas-fort-worth/ |
 | Home Buying | The Fed Meets This Week. Does a Fed Rate Hike Mean Higher Mortgage Rates for Buyers? | https://josephbogdan.com/does-a-fed-rate-hike-raise-mortgage-rates/ |
 | Builders & New Construction | How Do the 2027 FHA and Conforming Loan Limits Affect North Texas Builders' Price Points? | https://josephbogdan.com/loan-limits-north-texas-builder-price-points/ |
+| Real Estate Investing | The Fed Raised Rates Again. How Should North Texas Rental Investors Stress-Test a DSCR Loan? | https://josephbogdan.com/fed-rate-hike-dscr-rental-investors-north-texas/ |
 
 ## Builder resource pages
 - Builder Financing FAQ: https://josephbogdan.com/builders-developers/builder-financing-faq/
