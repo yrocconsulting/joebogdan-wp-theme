@@ -45,6 +45,7 @@ Avoid duplicating these topics; link to them where relevant.
 | Home Buying | The Fed Meets This Week. Does a Fed Rate Hike Mean Higher Mortgage Rates for Buyers? | https://josephbogdan.com/does-a-fed-rate-hike-raise-mortgage-rates/ |
 | Builders & New Construction | How Do the 2027 FHA and Conforming Loan Limits Affect North Texas Builders' Price Points? | https://josephbogdan.com/loan-limits-north-texas-builder-price-points/ |
 | Real Estate Investing | The Fed Raised Rates Again. How Should North Texas Rental Investors Stress-Test a DSCR Loan? | https://josephbogdan.com/fed-rate-hike-dscr-rental-investors-north-texas/ |
+| Construction & Land Loans | The Fed Raised Rates. What Does That Mean for Construction and Lot Loans in North Texas? | https://josephbogdan.com/fed-rate-hike-construction-and-lot-loans/ |
 
 ## Builder resource pages
 - Builder Financing FAQ: https://josephbogdan.com/builders-developers/builder-financing-faq/
