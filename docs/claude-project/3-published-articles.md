@@ -47,6 +47,7 @@ Avoid duplicating these topics; link to them where relevant.
 | Real Estate Investing | The Fed Raised Rates Again. How Should North Texas Rental Investors Stress-Test a DSCR Loan? | https://josephbogdan.com/fed-rate-hike-dscr-rental-investors-north-texas/ |
 | Construction & Land Loans | The Fed Raised Rates. What Does That Mean for Construction and Lot Loans in North Texas? | https://josephbogdan.com/fed-rate-hike-construction-and-lot-loans/ |
 | Texas Housing & Market | Texas Home Prices Slipped in November. What Do Softer Prices Mean for Appraisals and Equity? | https://josephbogdan.com/texas-home-prices-slip-appraisals-and-equity/ |
+| Home Buying | First-Time Buyers Rose to 31% of Sales in November. How Can Texas Down Payment Assistance Help? | https://josephbogdan.com/first-time-buyers-texas-down-payment-assistance/ |
 
 ## Builder resource pages
 - Builder Financing FAQ: https://josephbogdan.com/builders-developers/builder-financing-faq/
