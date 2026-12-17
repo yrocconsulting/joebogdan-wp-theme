@@ -49,6 +49,7 @@ Avoid duplicating these topics; link to them where relevant.
 | Texas Housing & Market | Texas Home Prices Slipped in November. What Do Softer Prices Mean for Appraisals and Equity? | https://josephbogdan.com/texas-home-prices-slip-appraisals-and-equity/ |
 | Home Buying | First-Time Buyers Rose to 31% of Sales in November. How Can Texas Down Payment Assistance Help? | https://josephbogdan.com/first-time-buyers-texas-down-payment-assistance/ |
 | Builders & New Construction | Builder Price Cuts Got Deeper in December. How Do They Affect Appraisals in Your Community? | https://josephbogdan.com/deeper-builder-price-cuts-community-appraisals/ |
+| Luxury & Jumbo | Jumbo Loan Options Expanded in November. What Does That Mean for North Texas Luxury Buyers? | https://josephbogdan.com/jumbo-loan-options-expand-north-texas-luxury-buyers/ |
 
 ## Builder resource pages
 - Builder Financing FAQ: https://josephbogdan.com/builders-developers/builder-financing-faq/
