@@ -51,6 +51,7 @@ Avoid duplicating these topics; link to them where relevant.
 | Builders & New Construction | Builder Price Cuts Got Deeper in December. How Do They Affect Appraisals in Your Community? | https://josephbogdan.com/deeper-builder-price-cuts-community-appraisals/ |
 | Luxury & Jumbo | Jumbo Loan Options Expanded in November. What Does That Mean for North Texas Luxury Buyers? | https://josephbogdan.com/jumbo-loan-options-expand-north-texas-luxury-buyers/ |
 | Mortgage Strategy | Refinances Now Center on Debt Consolidation. When Does a Cash-Out Refinance Make Sense in Texas? | https://josephbogdan.com/cash-out-refinance-debt-consolidation-texas/ |
+| Texas Housing Market | Housing Starts in the South Fell Sharply in November. What Does It Mean for North Texas? | https://josephbogdan.com/southern-housing-starts-low-north-texas-market/ |
 
 ## Builder resource pages
 - Builder Financing FAQ: https://josephbogdan.com/builders-developers/builder-financing-faq/
