@@ -52,6 +52,7 @@ Avoid duplicating these topics; link to them where relevant.
 | Luxury & Jumbo | Jumbo Loan Options Expanded in November. What Does That Mean for North Texas Luxury Buyers? | https://josephbogdan.com/jumbo-loan-options-expand-north-texas-luxury-buyers/ |
 | Mortgage Strategy | Refinances Now Center on Debt Consolidation. When Does a Cash-Out Refinance Make Sense in Texas? | https://josephbogdan.com/cash-out-refinance-debt-consolidation-texas/ |
 | Texas Housing Market | Housing Starts in the South Fell Sharply in November. What Does It Mean for North Texas? | https://josephbogdan.com/southern-housing-starts-low-north-texas-market/ |
+| Home Buying | Housing Affordability Slipped in Every Region in November. How Can North Texas Buyers Improve Their Numbers? | https://josephbogdan.com/housing-affordability-slips-north-texas-buyers/ |
 
 ## Builder resource pages
 - Builder Financing FAQ: https://josephbogdan.com/builders-developers/builder-financing-faq/
