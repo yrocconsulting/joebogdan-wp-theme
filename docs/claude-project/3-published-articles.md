@@ -53,6 +53,7 @@ Avoid duplicating these topics; link to them where relevant.
 | Mortgage Strategy | Refinances Now Center on Debt Consolidation. When Does a Cash-Out Refinance Make Sense in Texas? | https://josephbogdan.com/cash-out-refinance-debt-consolidation-texas/ |
 | Texas Housing Market | Housing Starts in the South Fell Sharply in November. What Does It Mean for North Texas? | https://josephbogdan.com/southern-housing-starts-low-north-texas-market/ |
 | Home Buying | Housing Affordability Slipped in Every Region in November. How Can North Texas Buyers Improve Their Numbers? | https://josephbogdan.com/housing-affordability-slips-north-texas-buyers/ |
+| Builders & New Construction | New Home Sales Slowed Again in November. How Can North Texas Builders Turn Traffic Into Closings? | https://josephbogdan.com/new-home-sales-slow-builders-convert-buyers/ |
 
 ## Builder resource pages
 - Builder Financing FAQ: https://josephbogdan.com/builders-developers/builder-financing-faq/
