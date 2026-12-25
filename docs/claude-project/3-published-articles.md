@@ -55,6 +55,7 @@ Avoid duplicating these topics; link to them where relevant.
 | Home Buying | Housing Affordability Slipped in Every Region in November. How Can North Texas Buyers Improve Their Numbers? | https://josephbogdan.com/housing-affordability-slips-north-texas-buyers/ |
 | Builders & New Construction | New Home Sales Slowed Again in November. How Can North Texas Builders Turn Traffic Into Closings? | https://josephbogdan.com/new-home-sales-slow-builders-convert-buyers/ |
 | Business Owners & Self-Employed | Fewer Small Business Owners Expect Revenue Growth. How Do Income Trends Affect a Self-Employed Mortgage? | https://josephbogdan.com/small-business-revenue-outlook-self-employed-mortgage/ |
+| Construction & Land Loans | Construction Service Costs Are Rising Faster Than Materials. What Does That Mean for Building a Home? | https://josephbogdan.com/construction-service-costs-rising-building-a-home/ |
 
 ## Builder resource pages
 - Builder Financing FAQ: https://josephbogdan.com/builders-developers/builder-financing-faq/

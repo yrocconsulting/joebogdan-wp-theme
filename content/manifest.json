@@ -1092,6 +1092,16 @@
       "seo_description": "A December survey shows fewer owners expect revenue to grow in 2027. Here is how lenders read income trends when a business owner applies for a mortgage.",
       "image": "business-owners.webp",
       "file": "posts/small-business-revenue-outlook-self-employed-mortgage.html"
+    },
+    {
+      "slug": "construction-service-costs-rising-building-a-home",
+      "title": "Construction Service Costs Are Rising Faster Than Materials. What Does That Mean for Building a Home?",
+      "category": "construction-land",
+      "excerpt": "NAHB says residential construction service costs rose 12.3 percent in a year while energy prices fell in November. Here is what that means for home builds.",
+      "seo_title": "Rising Construction Service Costs: What It Means for Builds",
+      "seo_description": "NAHB says residential construction service costs rose 12.3 percent in a year while energy prices fell in November. Here is what that means for home builds.",
+      "image": "feat-joseph-plan-review.webp",
+      "file": "posts/construction-service-costs-rising-building-a-home.html"
     }
   ]
 }
