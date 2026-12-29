@@ -1112,6 +1112,16 @@
       "seo_description": "The Dallas Fed raised its Texas job forecast after strong November hiring. Here is what job growth means for North Texas housing demand and homebuyers.",
       "image": "feat-joseph-model-home-b.webp",
       "file": "posts/texas-job-growth-north-texas-housing-market.html"
+    },
+    {
+      "slug": "pending-home-sales-fall-buyers-negotiate",
+      "title": "Fewer Buyers Signed Contracts in November. How Can North Texas Buyers Negotiate This Winter?",
+      "category": "home-buying",
+      "excerpt": "NAR says pending home sales fell 18.8 percent from a year earlier in November. Here is how North Texas buyers can negotiate price, terms and closing costs.",
+      "seo_title": "Pending Sales Fell: How North Texas Buyers Can Negotiate",
+      "seo_description": "NAR says pending home sales fell 18.8 percent from a year earlier in November. Here is how North Texas buyers can negotiate price, terms and closing costs.",
+      "image": "buyers.webp",
+      "file": "posts/pending-home-sales-fall-buyers-negotiate.html"
     }
   ]
 }
