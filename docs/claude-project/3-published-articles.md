@@ -58,6 +58,7 @@ Avoid duplicating these topics; link to them where relevant.
 | Construction & Land Loans | Construction Service Costs Are Rising Faster Than Materials. What Does That Mean for Building a Home? | https://josephbogdan.com/construction-service-costs-rising-building-a-home/ |
 | Texas Housing Market | Texas Job Growth Strengthened in November. What Does It Mean for the North Texas Housing Market? | https://josephbogdan.com/texas-job-growth-north-texas-housing-market/ |
 | Home Buying | Fewer Buyers Signed Contracts in November. How Can North Texas Buyers Negotiate This Winter? | https://josephbogdan.com/pending-home-sales-fall-buyers-negotiate/ |
+| Builders & New Construction | Nearly Half of New Homes Sold in November Were Priced Between $300,000 and $499,999. What Should North Texas Builders Take From That? | https://josephbogdan.com/new-home-sales-price-range-builder-strategy/ |
 
 ## Builder resource pages
 - Builder Financing FAQ: https://josephbogdan.com/builders-developers/builder-financing-faq/

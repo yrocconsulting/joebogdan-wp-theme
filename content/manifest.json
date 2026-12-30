@@ -1122,6 +1122,16 @@
       "seo_description": "NAR says pending home sales fell 18.8 percent from a year earlier in November. Here is how North Texas buyers can negotiate price, terms and closing costs.",
       "image": "buyers.webp",
       "file": "posts/pending-home-sales-fall-buyers-negotiate.html"
+    },
+    {
+      "slug": "new-home-sales-price-range-builder-strategy",
+      "title": "Nearly Half of New Homes Sold in November Were Priced Between $300,000 and $499,999. What Should North Texas Builders Take From That?",
+      "category": "builders-new-construction",
+      "excerpt": "Census data shows 49 percent of new homes sold in November were priced from $300,000 to $499,999. Here is what that price mix means for builder plans.",
+      "seo_title": "New Home Price Mix: What It Means for Builders",
+      "seo_description": "Census data shows 49 percent of new homes sold in November were priced from $300,000 to $499,999. Here is what that price mix means for builder plans.",
+      "image": "feat-joseph-model-home-c.webp",
+      "file": "posts/new-home-sales-price-range-builder-strategy.html"
     }
   ]
 }
