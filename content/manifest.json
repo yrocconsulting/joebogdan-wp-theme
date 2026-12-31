@@ -1132,6 +1132,16 @@
       "seo_description": "Census data shows 49 percent of new homes sold in November were priced from $300,000 to $499,999. Here is what that price mix means for builder plans.",
       "image": "feat-joseph-model-home-c.webp",
       "file": "posts/new-home-sales-price-range-builder-strategy.html"
+    },
+    {
+      "slug": "single-family-rent-growth-dallas-investors",
+      "title": "Single-Family Rents Rose 2.4 Percent Nationally, but Dallas Lagged. What Should North Texas Rental Investors Underwrite?",
+      "category": "real-estate-investing",
+      "excerpt": "Cotality says single-family rents rose 2.4 percent in October, with Dallas at 1.8 percent. Here is how North Texas investors can set realistic rent assumptions.",
+      "seo_title": "Single-Family Rent Growth: What Dallas Investors Should Know",
+      "seo_description": "Cotality says single-family rents rose 2.4 percent in October, with Dallas at 1.8 percent. Here is how North Texas investors can set realistic rent assumptions.",
+      "image": "strategy.webp",
+      "file": "posts/single-family-rent-growth-dallas-investors.html"
     }
   ]
 }
