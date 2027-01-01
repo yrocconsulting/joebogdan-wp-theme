@@ -60,6 +60,7 @@ Avoid duplicating these topics; link to them where relevant.
 | Home Buying | Fewer Buyers Signed Contracts in November. How Can North Texas Buyers Negotiate This Winter? | https://josephbogdan.com/pending-home-sales-fall-buyers-negotiate/ |
 | Builders & New Construction | Nearly Half of New Homes Sold in November Were Priced Between $300,000 and $499,999. What Should North Texas Builders Take From That? | https://josephbogdan.com/new-home-sales-price-range-builder-strategy/ |
 | Real Estate Investing | Single-Family Rents Rose 2.4 Percent Nationally, but Dallas Lagged. What Should North Texas Rental Investors Underwrite? | https://josephbogdan.com/single-family-rent-growth-dallas-investors/ |
+| Mortgage Strategy | The 2027 Conforming Loan Limit Takes Effect Today. Could a Jumbo Borrower Refinance Into a Conforming Loan? | https://josephbogdan.com/jumbo-to-conforming-refinance-loan-limit/ |
 
 ## Builder resource pages
 - Builder Financing FAQ: https://josephbogdan.com/builders-developers/builder-financing-faq/
